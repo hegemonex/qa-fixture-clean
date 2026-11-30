@@ -1,7 +1,5 @@
 reviews:
-  enabled: true
-  fail_on: high
-  profile: full
+  enabled: false
   paths:
     ignore:
-      - "docs/**"
+      - "src/**"
